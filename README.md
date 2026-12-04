@@ -28,14 +28,30 @@
 
 ## 👨‍💻 About Me
 
-I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at **VIT-AP University**, from **Patna, Bihar**. I build web products people actually use — AI assistants, study tools, and cloud apps — and I design the interfaces for them too.
+**Namaste 🙏**
 
-- 🔭 Currently focused on **VYORA AI** (YouTube Lecture Q&A) and **StorageVault** (Telegram cloud storage)
-- 🌱 Learning and working with **Google Gemini AI, FastAPI, Next.js, and Supabase**
+I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India 🇮🇳
+
+- 🎓 A CSE (AI/ML) student at **VIT-AP University**
+- 💻 Code 👨‍💻 Eat 🍔 Sleep 😴 Repeat 🔁
+- 🌐 Full-Stack Web Developer
+- 🎨 UI / UX designer
+- 🤖 Learning AI/ML, building with **Google Gemini**
 - 🎤 Presentation Designer & Event Manager — I present, pitch, and run events
-- 💬 Ask me about **Python, Java, JavaScript, web development, or AI-powered apps**
+- 🎵 Fun Fact: I love music — I built two music apps, **Playora** & **musivo**
+- 🤝 I'm looking to collaborate on web + AI projects
+- 📫 How to reach me: **kshaurya1527@gmail.com**
 
 > *"First, solve the problem. Then, write the code."* — John Johnson
+
+---
+
+## 📌 Present Status
+
+- 🔭 Building **VYORA AI** (YouTube Lecture Q&A) & **StorageVault** (Telegram cloud storage)
+- 🎓 Winter Semester 2026-27 at VIT-AP — CAT-1 exams in January 2027
+- 🌱 Learning **Google Gemini AI, FastAPI, Next.js, and Supabase**
+- 💼 Open to **internships & collaborations**
 
 ---
 
@@ -92,6 +108,8 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kshaurya-07&theme=github_dark)
 
 ![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kshaurya-07&theme=github_dark)
+
+![Most Used Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kshaurya-07&theme=github_dark)
 
 </div>
 
