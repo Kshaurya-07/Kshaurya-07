@@ -98,6 +98,22 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 ![3D Contribution Graph — Animated Seasons](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-season-animate.svg)
 
+### 🌈 More 3D Views
+
+![Classic Green 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-green.svg)
+
+![Animated Green 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-green-animate.svg)
+
+![Night View 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-night-view.svg)
+
+![Night Green 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-night-green.svg)
+
+![Season 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-season.svg)
+
+![South Season Animated 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-south-season-animate.svg)
+
+![Git Block 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-gitblock.svg)
+
 </div>
 
 ---
