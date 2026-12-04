@@ -47,8 +47,6 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 ## 📌 Present Status
 
-<img align="right" width="200" src="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/main/globe.png" alt="3D Earth globe" />
-
 - 🔭 Building **VYORA AI** (YouTube Lecture Q&A) & **StorageVault** (Telegram cloud storage)
 - 🎓 Winter Semester 2026-27 at VIT-AP — CAT-1 exams in January 2027
 - 🌱 Learning **Google Gemini AI, FastAPI, Next.js, and Supabase**
@@ -142,6 +140,16 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 | **Total Pull Requests** | **9** |
 | **Contributed to** | **11 repositories** |
 | **Public Repositories** | **9** |
+
+---
+
+## 🚗 Contribution Ride
+
+<div align="center">
+
+![Car building my contributions](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/main/car-animation.svg)
+
+</div>
 
 ---
 
