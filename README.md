@@ -28,6 +28,8 @@
 
 ## 👨‍💻 About Me
 
+<img align="right" width="200" src="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/main/avatar.png" alt="Kumar Shaurya 3D avatar" />
+
 **Namaste 🙏**
 
 I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India 🇮🇳
@@ -120,15 +122,15 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 ---
 
-## 🎮 Play Snake Game
+## 🐍 Contribution Snake
 
 <div align="center">
 
-[![Play Snake Game](https://img.shields.io/badge/🎮_Play_Snake_Game-00D4FF?style=for-the-badge&logo=github)](https://kshaurya-07.github.io/Kshaurya-07/snake-game/)
-
-**Play the classic Snake game — right in your browser!** Use arrow keys / WASD or swipe on mobile. Eat, grow, and beat your best score!
-
-[▶ Play now](https://kshaurya-07.github.io/Kshaurya-07/snake-game/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
+</picture>
 
 </div>
 
