@@ -41,8 +41,6 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 - 🎵 Fun Fact: I love music — I built two music apps, **Playora** & **musivo**
 - 🤝 I'm looking to collaborate on web + AI projects
 
-> *"First, solve the problem. Then, write the code."* — John Johnson
-
 ---
 
 ## 📌 Present Status
