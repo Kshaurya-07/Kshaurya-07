@@ -38,7 +38,6 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 ## 🎯 Goals
 
-- 🚀 **CampusEats pilot** — launching January 2027 at VIT-AP
 - 🎓 **CAT-1 exams** — January 2027, Winter Semester
 - 🤖 **Grow VYORA AI & StorageVault** — more features, more users
 - 💼 **Open to internships** — internships & collaborations welcome
