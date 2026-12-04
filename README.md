@@ -16,7 +16,7 @@
 
 </div>
 
-![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header)
+![Divider](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
 
 ## ✨ What I Do
 
@@ -24,7 +24,7 @@
 |---|---|---|---|
 | Full-stack web apps with React, Next.js & FastAPI | Clean, fast interfaces that feel effortless | Research-first design and flows users love | Interactive 3D experiences on the web |
 
-![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header)
+![Divider](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
 
 ## 👨‍💻 About Me
 
@@ -37,7 +37,7 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 > *"First, solve the problem. Then, write the code."* — John Johnson
 
-![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header)
+![Divider](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
 
 ## 🎯 Goals
 
@@ -45,7 +45,7 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 - 🤖 **Grow VYORA AI & StorageVault** — more features, more users
 - 💼 **Open to internships** — internships & collaborations welcome
 
-![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header)
+![Divider](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
 
 ## 💻 Tech Stack
 
@@ -66,7 +66,7 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
-![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header)
+![Divider](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
 
 ## 🚀 Featured Projects
 
@@ -81,7 +81,7 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 | **Avora** | https://github.com/Kshaurya-07/Avora | — |
 | **musivo** | https://github.com/Kshaurya-07/musivo | — |
 
-![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header)
+![Divider](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
 
 ## 📊 GitHub Stats
 
@@ -105,7 +105,21 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 | **Contributed to** | **11 repositories** |
 | **Public Repositories** | **9** |
 
-![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header)
+![Divider](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
+
+## 🎬 Live 3D Animation
+
+<div align="center">
+
+![Live 3D — Animated Seasons](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-season-animate.svg)
+
+![Live 3D — Animated Green](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-green-animate.svg)
+
+![Live 3D — Animated South Season](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-south-season-animate.svg)
+
+</div>
+
+![Divider](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
 
 ## 🤝 Connect With Me
 
@@ -119,7 +133,7 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 </div>
 
-![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header)
+![Divider](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
 
 <div align="center">
 
