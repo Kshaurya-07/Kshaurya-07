@@ -132,7 +132,6 @@ Food delivery from VIT-AP Food Street to your doorstep. Multi-stall cart, one or
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kumar_Shaurya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumar-shaurya-a404b0271)
-[![Gmail](https://img.shields.io/badge/Gmail-kshaurya1527@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kshaurya1527@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-_shau__rya_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_shau_rya_)
 [![Facebook](https://img.shields.io/badge/Facebook-kshaurya2507-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/kshaurya2507)
 
