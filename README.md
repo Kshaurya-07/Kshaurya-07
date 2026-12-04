@@ -143,25 +143,15 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 ---
 
-## 🚗 Contribution Ride
+## 🐍 Contribution Snake
 
 <div align="center">
 
-![Car building my contributions](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/main/car-animation.svg)
-
-</div>
-
----
-
-## 🎮 Play Flappy Bird
-
-<div align="center">
-
-[![Flappy Bird — tap to play](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/main/flappy-animation.svg)](https://kshaurya-07.github.io/Kshaurya-07/flappy-game/)
-
-**Tap / click / Space to flap — fly through the pipes and beat your best score!** 🐤
-
-[![Play Flappy Bird](https://img.shields.io/badge/▶_Play_Flappy_Bird-00D4FF?style=for-the-badge&logo=github)](https://kshaurya-07.github.io/Kshaurya-07/flappy-game/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
+</picture>
 
 </div>
 
