@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Kumar+Shaurya;Aspiring+AI+Engineer;B.Tech+CSE+(AI%2FML)+%40+VIT-AP;Web+Developer+%26+Designer;Python+%E2%80%A2+Java+%E2%80%A2+JavaScript" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Kumar+Shaurya;Web+Developer;Web+Designer;UI%2FUX+Designer;3D+Web+Designer" alt="Typing SVG" />
 
 <br/>
 
@@ -8,7 +8,7 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=Kshaurya-07&color=58A6FF&style=for-the-badge)](https://github.com/Kshaurya-07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kumar-shaurya-a404b0271)
 
-**2nd Year B.Tech CSE (AI/ML) @ VIT-AP University · Aspiring AI Engineer · Web Developer & Designer · Presentation Designer**
+**2nd Year B.Tech CSE (AI/ML) @ VIT-AP University · Aspiring AI Engineer**
 
 📍 Patna, Bihar, India &nbsp;·&nbsp; 👥 Google Developer Groups (GDG), VIT-AP &nbsp;·&nbsp; 🎓 Vellore Institute of Technology
 
@@ -16,57 +16,35 @@
 
 ---
 
-## 👨‍💻 Who I Am
+## ✨ What I Do
 
-I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at **VIT-AP University**, from **Patna, Bihar**. I build web products that people actually use — AI assistants, study tools, and cloud apps — and I design the interfaces for them too.
-
-- 🔭 Currently focused on **VYORA AI** (YouTube Lecture Q&A) and **StorageVault** (Telegram cloud storage)
-- 🌱 Learning and working with **Google Gemini AI, FastAPI, Next.js, and Supabase**
-- 🎨 Web design is my craft — I care about how a product *feels*, not just how it works
-- 🎤 Presentation Designer & Event Manager — I present, pitch, and run events
-- 💬 Ask me about **Python, Java, JavaScript, web development, or AI-powered apps**
+| 💻 **Web Developer** | 🎨 **Web Designer** | 🖱️ **UI/UX Designer** | 🌐 **3D Web Designer** |
+|---|---|---|---|
+| Full-stack web apps with React, Next.js & FastAPI | Clean, fast interfaces that feel effortless | Research-first design and flows users love | Interactive 3D experiences on the web |
 
 ---
 
-## 🛠️ What I Do
+## 👨‍💻 About Me
 
-| | |
-|---|---|
-| 💻 **Web Development** | Full-stack web apps — React, Next.js, FastAPI, Node.js |
-| 🎨 **Web Design** | Interfaces that are clean, fast, and easy to use |
-| 🔍 **UX Research** | Understanding users before designing for them |
-| 🖱️ **Interaction Design** | Animations and flows that make products feel alive |
-| 🤖 **AI Engineering** | Gemini-powered features — Q&A, quizzes, flashcards, search |
-| 🎤 **Presentation Design** | Decks and pitches that win rooms |
+I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at **VIT-AP University**, from **Patna, Bihar**. I build web products people actually use — AI assistants, study tools, and cloud apps — and I design the interfaces for them too.
+
+- 🔭 Currently focused on **VYORA AI** (YouTube Lecture Q&A) and **StorageVault** (Telegram cloud storage)
+- 🌱 Learning and working with **Google Gemini AI, FastAPI, Next.js, and Supabase**
+- 🎤 Presentation Designer & Event Manager — I present, pitch, and run events
+- 💬 Ask me about **Python, Java, JavaScript, web development, or AI-powered apps**
+
+> *"First, solve the problem. Then, write the code."* — John Johnson
 
 ---
 
 ## 💻 Tech Stack
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### AI, Data & Cloud
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+| Category | Technologies |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
+| **Backend & AI** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) |
+| **Data & Cloud** | ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 
 ---
 
@@ -104,6 +82,16 @@ Food delivery from VIT-AP Food Street to your doorstep. Multi-stall cart, one or
 ### More
 - **Avora** — https://github.com/Kshaurya-07/Avora
 - **musivo** — https://github.com/Kshaurya-07/musivo
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=Kshaurya-07&theme=tokyonight&no-frame=true&row=1&column=6)
+
+</div>
 
 ---
 
@@ -157,5 +145,7 @@ Food delivery from VIT-AP Food Street to your doorstep. Multi-stall cart, one or
 <div align="center">
 
 *Thanks for visiting! ⭐ Star a repo if you like what you see.*
+
+Made with ❤️ by **Kumar Shaurya**
 
 </div>
