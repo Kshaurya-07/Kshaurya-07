@@ -6,6 +6,7 @@
 
 [![Open to Work](https://img.shields.io/badge/Open_to_Work-Internships-00C853?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kumar-shaurya-a404b0271)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kumar-shaurya-a404b0271)
+![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=Kshaurya-07.Kshaurya-07)
 
 **2nd Year B.Tech CSE (AI/ML) @ VIT-AP University · Aspiring AI Engineer**
 
@@ -86,7 +87,21 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Kshaurya-07&theme=tokyonight)
 
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kshaurya-07&theme=github_dark)
+
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kshaurya-07&theme=github_dark)
+
 </div>
+
+### 🔢 GitHub in Numbers
+
+| | |
+|---|---|
+| **Total Commits** | **323** |
+| **Total Contributions** | **342** |
+| **Total Pull Requests** | **9** |
+| **Contributed to** | **11 repositories** |
+| **Public Repositories** | **9** |
 
 ---
 
@@ -98,21 +113,9 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 ![3D Contribution Graph — Animated Seasons](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-season-animate.svg)
 
-### 🌈 More 3D Views
+![3D Contribution Graph — Git Block](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-gitblock.svg)
 
-![Classic Green 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-green.svg)
-
-![Animated Green 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-green-animate.svg)
-
-![Night View 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-night-view.svg)
-
-![Night Green 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-night-green.svg)
-
-![Season 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-season.svg)
-
-![South Season Animated 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-south-season-animate.svg)
-
-![Git Block 3D](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-gitblock.svg)
+![3D Contribution Graph — Night View](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-night-view.svg)
 
 </div>
 
