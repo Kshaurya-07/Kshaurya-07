@@ -36,6 +36,15 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 ---
 
+## 🎯 Goals
+
+- 🚀 **CampusEats pilot** — launching January 2027 at VIT-AP
+- 🎓 **CAT-1 exams** — January 2027, Winter Semester
+- 🤖 **Grow VYORA AI & StorageVault** — more features, more users
+- 💼 **Open to internships** — internships & collaborations welcome
+
+---
+
 ## 💻 Tech Stack
 
 | Category | Technologies |
@@ -44,6 +53,16 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 | **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
 | **Backend & AI** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) |
 | **Data & Cloud** | ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
+
+## 🛠️ Tools I Use
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 ---
 
@@ -76,7 +95,9 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 <div align="center">
 
-![3D Contribution Graph](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib.svg)
+![3D Contribution Graph — Night Rainbow](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-night-rainbow.svg)
+
+![3D Contribution Graph — Animated Seasons](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-season-animate.svg)
 
 </div>
 
