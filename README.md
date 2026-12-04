@@ -105,22 +105,6 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 ---
 
-## 🏙️ My 3D Contribution Graph
-
-<div align="center">
-
-![3D Contribution Graph — Night Rainbow](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-night-rainbow.svg)
-
-![3D Contribution Graph — Animated Seasons](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-season-animate.svg)
-
-![3D Contribution Graph — Git Block](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-gitblock.svg)
-
-![3D Contribution Graph — Night View](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-night-view.svg)
-
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
