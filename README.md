@@ -40,7 +40,6 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 - 🎤 Presentation Designer & Event Manager — I present, pitch, and run events
 - 🎵 Fun Fact: I love music — I built two music apps, **Playora** & **musivo**
 - 🤝 I'm looking to collaborate on web + AI projects
-- 📫 How to reach me: **kshaurya1527@gmail.com**
 
 > *"First, solve the problem. Then, write the code."* — John Johnson
 
@@ -105,8 +104,6 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Kshaurya-07&theme=tokyonight)
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kshaurya-07&theme=github_dark)
-
 ![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kshaurya-07&theme=github_dark)
 
 ![Most Used Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kshaurya-07&theme=github_dark)
@@ -125,15 +122,15 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 ---
 
-## 🐍 Contribution Snake
+## 🎮 Play Snake Game
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
-</picture>
+[![Play Snake Game](https://img.shields.io/badge/🎮_Play_Snake_Game-00D4FF?style=for-the-badge&logo=github)](https://kshaurya-07.github.io/Kshaurya-07/snake-game/)
+
+**Play the classic Snake game — right in your browser!** Use arrow keys / WASD or swipe on mobile. Eat, grow, and beat your best score!
+
+[▶ Play now](https://kshaurya-07.github.io/Kshaurya-07/snake-game/)
 
 </div>
 
