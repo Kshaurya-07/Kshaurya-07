@@ -107,20 +107,6 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 ![Divider](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
 
-## 🎬 Live 3D Animation
-
-<div align="center">
-
-![Live 3D — Animated Seasons](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-season-animate.svg)
-
-![Live 3D — Animated Green](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-green-animate.svg)
-
-![Live 3D — Animated South Season](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/profile-3d-contrib/profile-3d-contrib/profile-south-season-animate.svg)
-
-</div>
-
-![Divider](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header)
-
 ## 🤝 Connect With Me
 
 <div align="center">
