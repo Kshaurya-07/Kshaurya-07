@@ -107,6 +107,20 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
+</picture>
+
+</div>
+
+---
+
 ## 🤝 Connect With Me
 
 <div align="center">
