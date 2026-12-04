@@ -14,6 +14,8 @@
 
 📍 Patna, Bihar, India &nbsp;·&nbsp; 👥 Google Developer Groups (GDG), VIT-AP &nbsp;·&nbsp; 🎓 Vellore Institute of Technology
 
+![Motto](https://capsule-render.vercel.app/api?type=rounded&color=gradient&height=70&text=Building%20the%20future%2C%20one%20commit%20at%20a%20time&fontSize=20&fontColor=ffffff)
+
 </div>
 
 ---
@@ -91,16 +93,16 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Live |
-|---|---|---|
-| 🤖 **[Jarvis](https://github.com/Kshaurya-07/Jarvis)** | Personal AI assistant — Python/FastAPI + Gemini, Google sign-in, your own Gemini key. Chat, voice, notes, reminders, Companion PWA. | [jarvis-kumar-shaurya.vercel.app](https://jarvis-kumar-shaurya.vercel.app/) |
-| 🎓 **[VYORA AI](https://github.com/Kshaurya-07/Video-Media-Knowledge-Extractor)** | YouTube Lecture Q&A — timestamped Q&A, quizzes, flashcards, mind-maps, and notes in 14 languages. | [vyora-6cis.vercel.app](https://vyora-6cis.vercel.app/) |
-| ☁️ **[StorageVault](https://github.com/Kshaurya-07/StorageVault)** | Telegram cloud storage — your Saved Messages as a personal cloud drive, with AI search in any language. | [storagevault-jl2g.onrender.com](https://storagevault-jl2g.onrender.com/) |
-| ✨ **[NEXA](https://github.com/Kshaurya-07/NEXA)** | Created and designed by **Team Glitchers** — Kunal Ugale, Harsh Vardhan, and Kumar Shaurya. | [nexa-liard-seven.vercel.app](https://nexa-liard-seven.vercel.app/) |
-| 🍔 **[CampusEats](https://github.com/Kshaurya-07/CampusEats)** | Food delivery from VIT-AP Food Street to your doorstep. Multi-stall cart, one order, one payment. Pilot launching January 2027. | [campus-eats-plum.vercel.app](https://campus-eats-plum.vercel.app/) |
-| 🎵 **[Playora](https://github.com/Kshaurya-07/playora)** | Music app. | [playora-9vyz.onrender.com](https://playora-9vyz.onrender.com/) |
-| **Avora** | https://github.com/Kshaurya-07/Avora | — |
-| **musivo** | https://github.com/Kshaurya-07/musivo | — |
+| Project | What it is | Stack | Live |
+|---|---|---|---|
+| 🤖 **[Jarvis](https://github.com/Kshaurya-07/Jarvis)** | Personal AI assistant — Python/FastAPI + Gemini, Google sign-in, your own Gemini key. Chat, voice, notes, reminders, Companion PWA. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | [jarvis-kumar-shaurya.vercel.app](https://jarvis-kumar-shaurya.vercel.app/) |
+| 🎓 **[VYORA AI](https://github.com/Kshaurya-07/Video-Media-Knowledge-Extractor)** | YouTube Lecture Q&A — timestamped Q&A, quizzes, flashcards, mind-maps, and notes in 14 languages. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | [vyora-6cis.vercel.app](https://vyora-6cis.vercel.app/) |
+| ☁️ **[StorageVault](https://github.com/Kshaurya-07/StorageVault)** | Telegram cloud storage — your Saved Messages as a personal cloud drive, with AI search in any language. | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) | [storagevault-jl2g.onrender.com](https://storagevault-jl2g.onrender.com/) |
+| ✨ **[NEXA](https://github.com/Kshaurya-07/NEXA)** | Created and designed by **Team Glitchers** — Kunal Ugale, Harsh Vardhan, and Kumar Shaurya. | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | [nexa-liard-seven.vercel.app](https://nexa-liard-seven.vercel.app/) |
+| 🍔 **[CampusEats](https://github.com/Kshaurya-07/CampusEats)** | Food delivery from VIT-AP Food Street to your doorstep. Multi-stall cart, one order, one payment. Pilot launching January 2027. | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | [campus-eats-plum.vercel.app](https://campus-eats-plum.vercel.app/) |
+| 🎵 **[Playora](https://github.com/Kshaurya-07/playora)** | Music app. | — | [playora-9vyz.onrender.com](https://playora-9vyz.onrender.com/) |
+| **Avora** | https://github.com/Kshaurya-07/Avora | — | — |
+| **musivo** | https://github.com/Kshaurya-07/musivo | — | — |
 
 ---
 
