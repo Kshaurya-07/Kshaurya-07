@@ -5,7 +5,6 @@
 <br/>
 
 [![Open to Work](https://img.shields.io/badge/Open_to_Work-Internships-00C853?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kumar-shaurya-a404b0271)
-[![Profile Views](https://komarev.com/ghpvc/?username=Kshaurya-07&color=58A6FF&style=for-the-badge)](https://github.com/Kshaurya-07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kumar-shaurya-a404b0271)
 
 **2nd Year B.Tech CSE (AI/ML) @ VIT-AP University · Aspiring AI Engineer**
@@ -50,48 +49,16 @@ I'm **Kumar Shaurya**, a second-year B.Tech Computer Science (AI/ML) student at 
 
 ## 🚀 Featured Projects
 
-### 🤖 Jarvis — Personal AI Assistant
-[![Jarvis](https://github-readme-stats.vercel.app/api/pin/?username=Kshaurya-07&repo=Jarvis&theme=tokyonight)](https://github.com/Kshaurya-07/Jarvis)
-Python/FastAPI + Gemini, with Google sign-in and your own Gemini key. Chat, voice, notes, reminders, and a Companion PWA.
-🔗 Live: https://jarvis-kumar-shaurya.vercel.app/
-
-### 🎓 VYORA AI — YouTube Lecture Q&A
-[![VYORA](https://github-readme-stats.vercel.app/api/pin/?username=Kshaurya-07&repo=Video-Media-Knowledge-Extractor&theme=tokyonight)](https://github.com/Kshaurya-07/Video-Media-Knowledge-Extractor)
-Turn any YouTube lecture into timestamped Q&A, quizzes, flashcards, mind-maps, and notes — in 14 languages.
-🔗 Live: https://vyora-6cis.vercel.app/
-
-### ☁️ StorageVault — Telegram Cloud Storage
-[![StorageVault](https://github-readme-stats.vercel.app/api/pin/?username=Kshaurya-07&repo=StorageVault&theme=tokyonight)](https://github.com/Kshaurya-07/StorageVault)
-Your Telegram Saved Messages, turned into a personal cloud drive — with AI search in any language. Next.js + Prisma + GramJS.
-🔗 Live: https://storagevault-jl2g.onrender.com/
-
-### ✨ NEXA — by Team Glitchers
-[![NEXA](https://github-readme-stats.vercel.app/api/pin/?username=Kshaurya-07&repo=NEXA&theme=tokyonight)](https://github.com/Kshaurya-07/NEXA)
-Created and designed by **Team Glitchers** — Kunal Ugale, Harsh Vardhan, and Kumar Shaurya.
-🔗 Live: https://nexa-liard-seven.vercel.app/
-
-### 🍔 CampusEats — Campus Food Delivery
-[![CampusEats](https://github-readme-stats.vercel.app/api/pin/?username=Kshaurya-07&repo=CampusEats&theme=tokyonight)](https://github.com/Kshaurya-07/CampusEats)
-Food delivery from VIT-AP Food Street to your doorstep. Multi-stall cart, one order, one payment. Pilot launching January 2027.
-🔗 Live: https://campus-eats-plum.vercel.app/
-
-### 🎵 Playora
-[![playora](https://github-readme-stats.vercel.app/api/pin/?username=Kshaurya-07&repo=playora&theme=tokyonight)](https://github.com/Kshaurya-07/playora)
-🔗 Live: https://playora-9vyz.onrender.com/
-
-### More
-- **Avora** — https://github.com/Kshaurya-07/Avora
-- **musivo** — https://github.com/Kshaurya-07/musivo
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=Kshaurya-07&theme=tokyonight&no-frame=true&row=1&column=6)
-
-</div>
+| Project | What it is | Live |
+|---|---|---|
+| 🤖 **[Jarvis](https://github.com/Kshaurya-07/Jarvis)** | Personal AI assistant — Python/FastAPI + Gemini, Google sign-in, your own Gemini key. Chat, voice, notes, reminders, Companion PWA. | [jarvis-kumar-shaurya.vercel.app](https://jarvis-kumar-shaurya.vercel.app/) |
+| 🎓 **[VYORA AI](https://github.com/Kshaurya-07/Video-Media-Knowledge-Extractor)** | YouTube Lecture Q&A — timestamped Q&A, quizzes, flashcards, mind-maps, and notes in 14 languages. | [vyora-6cis.vercel.app](https://vyora-6cis.vercel.app/) |
+| ☁️ **[StorageVault](https://github.com/Kshaurya-07/StorageVault)** | Telegram cloud storage — your Saved Messages as a personal cloud drive, with AI search in any language. | [storagevault-jl2g.onrender.com](https://storagevault-jl2g.onrender.com/) |
+| ✨ **[NEXA](https://github.com/Kshaurya-07/NEXA)** | Created and designed by **Team Glitchers** — Kunal Ugale, Harsh Vardhan, and Kumar Shaurya. | [nexa-liard-seven.vercel.app](https://nexa-liard-seven.vercel.app/) |
+| 🍔 **[CampusEats](https://github.com/Kshaurya-07/CampusEats)** | Food delivery from VIT-AP Food Street to your doorstep. Multi-stall cart, one order, one payment. Pilot launching January 2027. | [campus-eats-plum.vercel.app](https://campus-eats-plum.vercel.app/) |
+| 🎵 **[Playora](https://github.com/Kshaurya-07/playora)** | Music app. | [playora-9vyz.onrender.com](https://playora-9vyz.onrender.com/) |
+| **Avora** | https://github.com/Kshaurya-07/Avora | — |
+| **musivo** | https://github.com/Kshaurya-07/musivo | — |
 
 ---
 
@@ -99,9 +66,7 @@ Food delivery from VIT-AP Food Street to your doorstep. Multi-stall cart, one or
 
 <div align="center">
 
-![Kumar Shaurya's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kshaurya-07&show_icons=true&theme=tokyonight&count_private=true)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Kshaurya-07&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kshaurya-07&layout=compact&theme=tokyonight)
 
 </div>
 
@@ -117,22 +82,12 @@ Food delivery from VIT-AP Food Street to your doorstep. Multi-stall cart, one or
 
 ---
 
-## 📈 Activity
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Kshaurya-07&theme=tokyo-night&hide_border=true)
-
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kumar_Shaurya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumar-shaurya-a404b0271)
-[![Instagram](https://img.shields.io/badge/Instagram-_shau__rya_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_shau_rya_)
+[![Instagram](https://img.shields.io/badge/Instagram-__.shau__rya.__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_.shau_rya._)
 [![Facebook](https://img.shields.io/badge/Facebook-kshaurya2507-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/kshaurya2507)
 
 **Open to internships & collaborations — let's build something great.**
