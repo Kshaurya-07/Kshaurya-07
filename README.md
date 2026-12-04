@@ -143,15 +143,11 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 ---
 
-## 🐍 Contribution Snake
+## 🚗 Contribution Ride
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
-</picture>
+![Car building my contributions](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/main/car-animation.svg)
 
 </div>
 
