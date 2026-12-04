@@ -47,6 +47,8 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 ## 📌 Present Status
 
+<img align="right" width="200" src="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/main/globe.png" alt="3D Earth globe" />
+
 - 🔭 Building **VYORA AI** (YouTube Lecture Q&A) & **StorageVault** (Telegram cloud storage)
 - 🎓 Winter Semester 2026-27 at VIT-AP — CAT-1 exams in January 2027
 - 🌱 Learning **Google Gemini AI, FastAPI, Next.js, and Supabase**
@@ -63,6 +65,12 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 ---
 
 ## 💻 Tech Stack
+
+<div align="center">
+
+![My Skills](https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,nextjs,tailwind,fastapi,nodejs,supabase,postgres,prisma,vercel,git,github,vscode)
+
+</div>
 
 | Category | Technologies |
 |---|---|
@@ -104,11 +112,26 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Kshaurya-07&theme=tokyonight)
 
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kshaurya-07&theme=github_dark)
-
-![Most Used Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kshaurya-07&theme=github_dark)
-
 </div>
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kshaurya-07&theme=github_dark" alt="GitHub Stats" />
+    </td>
+    <td width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kshaurya-07&theme=github_dark" alt="Most Used Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kshaurya-07&theme=github_dark" alt="Repos per Language" />
+    </td>
+    <td width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kshaurya-07&theme=github_dark&utcOffset=5.5" alt="Most Productive Time" />
+    </td>
+  </tr>
+</table>
 
 ### 🔢 GitHub in Numbers
 
@@ -122,15 +145,15 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 ---
 
-## 🐍 Contribution Snake
+## 🎮 Play Flappy Bird
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/output/github-snake.svg" />
-</picture>
+[![Flappy Bird — tap to play](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/main/flappy-banner.png)](https://kshaurya-07.github.io/Kshaurya-07/flappy-game/)
+
+**Tap / click / Space to flap — fly through the pipes and beat your best score!** 🐤
+
+[![Play Flappy Bird](https://img.shields.io/badge/▶_Play_Flappy_Bird-00D4FF?style=for-the-badge&logo=github)](https://kshaurya-07.github.io/Kshaurya-07/flappy-game/)
 
 </div>
 

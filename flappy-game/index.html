@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Flappy Shaurya — Play the Game</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    background: #0d1117;
+    color: #e6edf3;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    user-select: none;
+  }
+  h1 {
+    font-size: clamp(26px, 6vw, 40px);
+    background: linear-gradient(90deg, #00d4ff, #7c3aed, #f472b6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 4px;
+    text-align: center;
+  }
+  p.sub { color: #8b949e; margin-bottom: 14px; text-align: center; font-size: 14px; }
+  #gameWrap {
+    position: relative;
+    width: min(92vw, 420px);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px #30363d, 0 18px 50px rgba(0,0,0,.55);
+  }
+  canvas { display: block; width: 100%; height: auto; touch-action: none; cursor: pointer; }
+  .hud {
+    position: absolute; top: 12px; left: 0; right: 0;
+    display: flex; justify-content: center; gap: 10px; pointer-events: none;
+  }
+  .pill {
+    background: rgba(13,17,23,.78); border: 1px solid #30363d;
+    padding: 6px 14px; border-radius: 999px; font-weight: 700; font-size: 14px;
+  }
+  .pill span { color: #00d4ff; }
+  .overlay {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: rgba(13,17,23,.55); backdrop-filter: blur(2px);
+    text-align: center; padding: 20px;
+  }
+  .overlay h2 { font-size: 28px; margin-bottom: 8px; }
+  .overlay p { color: #c9d1d9; font-size: 14px; line-height: 1.5; margin-bottom: 14px; }
+  .overlay .big { font-size: 44px; font-weight: 800; color: #ffd23f; margin-bottom: 4px; }
+  button {
+    background: linear-gradient(90deg, #00d4ff, #7c3aed);
+    color: #fff; border: none; border-radius: 999px;
+    padding: 12px 28px; font-size: 16px; font-weight: 700; cursor: pointer;
+    box-shadow: 0 6px 20px rgba(0,212,255,.35);
+  }
+  button:active { transform: scale(.97); }
+  .controls { margin-top: 14px; color: #8b949e; font-size: 13px; text-align: center; line-height: 1.6; }
+  .controls b { color: #e6edf3; }
+  a.back { margin-top: 16px; color: #00d4ff; text-decoration: none; font-size: 14px; }
+  a.back:hover { text-decoration: underline; }
+  footer { margin-top: 14px; color: #6e7681; font-size: 12px; }
+</style>
+</head>
+<body>
+  <h1>🐤 Flappy Shaurya</h1>
+  <p class="sub">Tap, click or press Space to flap — don't hit the pipes!</p>
+
+  <div id="gameWrap">
+    <canvas id="game" width="420" height="560"></canvas>
+    <div class="hud">
+      <div class="pill">Score: <span id="score">0</span></div>
+      <div class="pill">Best: <span id="best">0</span></div>
+    </div>
+    <div class="overlay" id="overlay">
+      <h2 id="ovTitle">Ready?</h2>
+      <div class="big" id="ovScore" style="display:none">0</div>
+      <p id="ovText">Tap / click / Space to flap.<br/>Fly through the gaps and beat your best!</p>
+      <button id="startBtn">▶ &nbsp;Play</button>
+    </div>
+  </div>
+
+  <div class="controls">
+    <b>Space / ↑ / Click / Tap</b> — flap &nbsp;•&nbsp; <b>P</b> — pause &nbsp;•&nbsp; <b>R</b> — restart
+  </div>
+  <a class="back" href="https://github.com/Kshaurya-07">← Back to Kumar Shaurya's GitHub profile</a>
+  <footer>Made with ❤️ by Kumar Shaurya</footer>
+
+<script>
+(function () {
+  const canvas = document.getElementById('game');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  const scoreEl = document.getElementById('score');
+  const bestEl = document.getElementById('best');
+  const overlay = document.getElementById('overlay');
+  const ovTitle = document.getElementById('ovTitle');
+  const ovText = document.getElementById('ovText');
+  const ovScore = document.getElementById('ovScore');
+  const startBtn = document.getElementById('startBtn');
+
+  const GROUND_H = 64;
+  const GRAVITY = 0.45, FLAP = -7.6, PIPE_W = 68, GAP = 158, PIPE_SPEED = 2.6, PIPE_INTERVAL = 95;
+
+  let bird, pipes, frame, score, best, state, groundX;
+  best = +(localStorage.getItem('flappy-shaurya-best') || 0);
+  bestEl.textContent = best;
+
+  // decorative clouds
+  const clouds = [
+    { x: 40, y: 70, s: 1 }, { x: 220, y: 130, s: .7 }, { x: 330, y: 50, s: .85 },
+    { x: 120, y: 200, s: .6 }, { x: 290, y: 240, s: .75 }
+  ];
+
+  function reset() {
+    bird = { x: 90, y: H / 2 - 40, vy: 0, r: 15, rot: 0 };
+    pipes = [];
+    frame = 0; score = 0; groundX = 0;
+    scoreEl.textContent = '0';
+  }
+
+  function spawnPipe() {
+    const minY = 80, maxY = H - GROUND_H - GAP - 80;
+    const topH = minY + Math.random() * (maxY - minY);
+    pipes.push({ x: W + 10, topH: topH, passed: false });
+  }
+
+  function flap() {
+    if (state === 'ready') { state = 'playing'; hideOverlay(); }
+    if (state === 'playing') { bird.vy = FLAP; }
+    if (state === 'over') { start(); }
+  }
+
+  function start() {
+    reset();
+    state = 'playing';
+    hideOverlay();
+  }
+
+  function gameOver() {
+    state = 'over';
+    if (score > best) { best = score; localStorage.setItem('flappy-shaurya-best', best); bestEl.textContent = best; }
+    ovTitle.textContent = '💥 Game Over!';
+    ovScore.style.display = 'block';
+    ovScore.textContent = score;
+    ovText.innerHTML = score >= best && score > 0
+      ? 'New best score! 🎉<br/>Tap Play to try again.'
+      : 'Best: ' + best + '<br/>Tap Play to try again.';
+    startBtn.textContent = '↻ &nbsp;Play Again';
+    overlay.style.display = 'flex';
+  }
+
+  function hideOverlay() { overlay.style.display = 'none'; }
+
+  function update() {
+    frame++;
+    groundX = (groundX + PIPE_SPEED) % 24;
+    clouds.forEach(c => { c.x -= 0.4; if (c.x < -70) c.x = W + 40; });
+
+    if (state !== 'playing') return;
+
+    bird.vy += GRAVITY;
+    bird.y += bird.vy;
+    bird.rot = Math.max(-0.45, Math.min(1.1, bird.vy * 0.09));
+
+    if (frame % PIPE_INTERVAL === 0) spawnPipe();
+
+    for (let i = pipes.length - 1; i >= 0; i--) {
+      const p = pipes[i];
+      p.x -= PIPE_SPEED;
+      if (!p.passed && p.x + PIPE_W < bird.x - bird.r) { p.passed = true; score++; scoreEl.textContent = score; }
+      if (p.x + PIPE_W < -10) pipes.splice(i, 1);
+
+      // collision
+      const inX = bird.x + bird.r > p.x && bird.x - bird.r < p.x + PIPE_W;
+      const topBottom = p.topH, bottomTop = p.topH + GAP;
+      if (inX && (bird.y - bird.r < topBottom || bird.y + bird.r > bottomTop)) return gameOver();
+    }
+
+    if (bird.y + bird.r >= H - GROUND_H || bird.y - bird.r <= 0) return gameOver();
+  }
+
+  function drawSky() {
+    const g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, '#4fc3f7'); g.addColorStop(.6, '#81d4fa'); g.addColorStop(1, '#b3e5fc');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    // sun
+    ctx.fillStyle = '#fff176';
+    ctx.beginPath(); ctx.arc(350, 62, 26, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = 'rgba(255,241,118,.35)';
+    ctx.beginPath(); ctx.arc(350, 62, 38, 0, Math.PI * 2); ctx.fill();
+    // clouds
+    ctx.fillStyle = 'rgba(255,255,255,.9)';
+    clouds.forEach(c => {
+      ctx.beginPath();
+      ctx.arc(c.x, c.y, 18 * c.s, 0, Math.PI * 2);
+      ctx.arc(c.x + 18 * c.s, c.y + 4 * c.s, 14 * c.s, 0, Math.PI * 2);
+      ctx.arc(c.x - 18 * c.s, c.y + 5 * c.s, 13 * c.s, 0, Math.PI * 2);
+      ctx.fill();
+    });
+  }
+
+  function drawPipes() {
+    pipes.forEach(p => {
+      const grad = ctx.createLinearGradient(p.x, 0, p.x + PIPE_W, 0);
+      grad.addColorStop(0, '#2e9e44'); grad.addColorStop(.5, '#7ee787'); grad.addColorStop(1, '#2e9e44');
+      ctx.fillStyle = grad;
+      // top pipe
+      ctx.fillRect(p.x, 0, PIPE_W, p.topH);
+      ctx.fillRect(p.x - 4, p.topH - 22, PIPE_W + 8, 22);
+      // bottom pipe
+      const by = p.topH + GAP;
+      ctx.fillRect(p.x, by, PIPE_W, H - GROUND_H - by);
+      ctx.fillRect(p.x - 4, by, PIPE_W + 8, 22);
+      // pipe rims
+      ctx.fillStyle = 'rgba(0,0,0,.18)';
+      ctx.fillRect(p.x - 4, p.topH - 22, PIPE_W + 8, 4);
+      ctx.fillRect(p.x - 4, by + 18, PIPE_W + 8, 4);
+    });
+  }
+
+  function drawGround() {
+    ctx.fillStyle = '#8d6e63'; ctx.fillRect(0, H - GROUND_H, W, GROUND_H);
+    ctx.fillStyle = '#7ee787'; ctx.fillRect(0, H - GROUND_H, W, 14);
+    ctx.fillStyle = 'rgba(0,0,0,.15)';
+    for (let x = -groundX; x < W; x += 24) ctx.fillRect(x, H - GROUND_H + 26, 12, 6);
+  }
+
+  function drawBird() {
+    ctx.save();
+    ctx.translate(bird.x, bird.y);
+    ctx.rotate(bird.rot);
+    // body
+    ctx.fillStyle = '#ffd23f';
+    ctx.beginPath(); ctx.arc(0, 0, bird.r, 0, Math.PI * 2); ctx.fill();
+    // wing
+    ctx.fillStyle = '#f5a623';
+    ctx.beginPath(); ctx.ellipse(-4, 3, 9, 6, -0.5, 0, Math.PI * 2); ctx.fill();
+    // eye
+    ctx.fillStyle = '#fff';
+    ctx.beginPath(); ctx.arc(6, -6, 5, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#111';
+    ctx.beginPath(); ctx.arc(8, -6, 2.5, 0, Math.PI * 2); ctx.fill();
+    // beak
+    ctx.fillStyle = '#ff7043';
+    ctx.beginPath(); ctx.moveTo(12, -2); ctx.lineTo(22, 1); ctx.lineTo(12, 5); ctx.closePath(); ctx.fill();
+    ctx.restore();
+  }
+
+  function draw() {
+    drawSky(); drawPipes(); drawGround();
+    if (state === 'ready') {
+      // idle bobbing bird
+      bird.y = H / 2 - 40 + Math.sin(frame * 0.06) * 8;
+      ctx.fillStyle = 'rgba(13,17,23,.65)';
+      ctx.font = 'bold 20px system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('Tap to flap!', W / 2, H / 2 + 90);
+    }
+    drawBird();
+  }
+
+  function loop() { update(); draw(); requestAnimationFrame(loop); }
+
+  // input
+  canvas.addEventListener('pointerdown', e => { e.preventDefault(); flap(); });
+  startBtn.addEventListener('click', () => { if (state === 'over') start(); else flap(); });
+  window.addEventListener('keydown', e => {
+    if (e.code === 'Space' || e.code === 'ArrowUp') { e.preventDefault(); flap(); }
+    if (e.code === 'KeyR') start();
+    if (e.code === 'KeyP' && state === 'playing') { state = 'paused'; ovTitle.textContent = 'Paused'; ovScore.style.display = 'none'; ovText.textContent = 'Press P or tap Play to resume.'; startBtn.textContent = '▶ &nbsp;Resume'; overlay.style.display = 'flex'; }
+    else if (e.code === 'KeyP' && state === 'paused') { state = 'playing'; hideOverlay(); }
+  });
+
+  reset();
+  state = 'ready';
+  loop();
+})();
+</script>
+</body>
+</html>
