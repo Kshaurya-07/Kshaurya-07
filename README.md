@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=wave&color=gradient&height=220&section=header&text=Kumar%20Shaurya&fontSize=50&fontColor=ffffff&desc=Aspiring%20AI%20Engineer&descSize=22&descAlignY=75)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Web+Developer;Web+Designer;UI%2FUX+Designer;3D+Web+Designer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Hi%2C+I%27m+Kumar+Shaurya;Web+Developer;Web+Designer;UI%2FUX+Designer;3D+Web+Designer" alt="Typing SVG" />
 
 <br/>
 
