@@ -149,7 +149,7 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 <div align="center">
 
-[![Flappy Bird — tap to play](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/main/flappy-banner.png)](https://kshaurya-07.github.io/Kshaurya-07/flappy-game/)
+[![Flappy Bird — tap to play](https://raw.githubusercontent.com/Kshaurya-07/Kshaurya-07/main/flappy-animation.svg)](https://kshaurya-07.github.io/Kshaurya-07/flappy-game/)
 
 **Tap / click / Space to flap — fly through the pipes and beat your best score!** 🐤
 
