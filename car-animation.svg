@@ -53,7 +53,7 @@
 <rect x="545" y="74" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#0e4429;#0e4429;#161b22;#161b22" keyTimes="0;0.643;0.683;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
 <rect x="561" y="74" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#0e4429;#0e4429;#161b22;#161b22" keyTimes="0;0.658;0.698;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
 <rect x="577" y="74" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#0e4429;#0e4429;#161b22;#161b22" keyTimes="0;0.673;0.713;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
-<rect x="593" y="74" width="13" height="13" rx="2" fill="#161b22"/>
+<rect x="593" y="74" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#0e4429;#0e4429;#161b22;#161b22" keyTimes="0;0.688;0.728;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
 <rect x="193" y="90" width="13" height="13" rx="2" fill="#161b22"/>
 <rect x="209" y="90" width="13" height="13" rx="2" fill="#161b22"/>
 <rect x="225" y="90" width="13" height="13" rx="2" fill="#161b22"/>
