@@ -79,7 +79,7 @@
 <rect x="545" y="90" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#0e4429;#0e4429;#161b22;#161b22" keyTimes="0;0.643;0.683;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
 <rect x="561" y="90" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#0e4429;#0e4429;#161b22;#161b22" keyTimes="0;0.658;0.698;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
 <rect x="577" y="90" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#006d32;#006d32;#161b22;#161b22" keyTimes="0;0.673;0.713;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
-<rect x="593" y="90" width="13" height="13" rx="2" fill="#161b22"/>
+<rect x="593" y="90" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#0e4429;#0e4429;#161b22;#161b22" keyTimes="0;0.688;0.728;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
 <rect x="193" y="106" width="13" height="13" rx="2" fill="#161b22"/>
 <rect x="209" y="106" width="13" height="13" rx="2" fill="#161b22"/>
 <rect x="225" y="106" width="13" height="13" rx="2" fill="#161b22"/>
@@ -105,7 +105,7 @@
 <rect x="545" y="106" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#0e4429;#0e4429;#161b22;#161b22" keyTimes="0;0.643;0.683;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
 <rect x="561" y="106" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#0e4429;#0e4429;#161b22;#161b22" keyTimes="0;0.658;0.698;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
 <rect x="577" y="106" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#006d32;#006d32;#161b22;#161b22" keyTimes="0;0.673;0.713;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
-<rect x="593" y="106" width="13" height="13" rx="2" fill="#161b22"/>
+<rect x="593" y="106" width="13" height="13" rx="2" fill="#161b22"><animate attributeName="fill" values="#161b22;#161b22;#39d353;#39d353;#161b22;#161b22" keyTimes="0;0.688;0.728;0.92;0.97;1" dur="9.0s" repeatCount="indefinite"/></rect>
 <rect x="193" y="122" width="13" height="13" rx="2" fill="#161b22"/>
 <rect x="209" y="122" width="13" height="13" rx="2" fill="#161b22"/>
 <rect x="225" y="122" width="13" height="13" rx="2" fill="#161b22"/>
