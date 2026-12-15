@@ -49,7 +49,7 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 
 ## 📌 Present Status
 
-- 🔭 Building **VYORA AI** (YouTube Lecture Q&A) & **StorageVault** (Telegram cloud storage)
+- 🔭 Building **VYORA AI** — expanding into a multilingual lecture summarizer with an interactive concept graph (E-Cell EDT-013) — & **StorageVault** (Telegram cloud storage)
 - 🎓 Winter Semester 2026-27 at VIT-AP — CAT-1 exams 25 Jan – 1 Feb 2027
 - 🌱 Learning **Google Gemini AI, FastAPI, Next.js, and Supabase** — GitHub Repo Explainer (Code-RAG) is next
 - 💼 Open to **internships & collaborations**
@@ -59,7 +59,7 @@ I'm **Kumar Shaurya**, an enthusiastic developer from **Patna, Bihar**, India �
 ## 🎯 Goals
 
 - 🎓 **CAT-1 exams** — 25 Jan – 1 Feb 2027, Winter Semester
-- 🤖 **Grow VYORA AI & StorageVault** — more features, more users
+- 🤖 **Grow VYORA AI & StorageVault** — ship the EDT-013 lecture summarizer & concept graph, more features, more users
 - 💻 **Build GitHub Repo Explainer** (Code-RAG) — next project after VYORA
 - 💼 **Open to internships** — internships & collaborations welcome
 
